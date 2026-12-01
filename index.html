@@ -1,0 +1,241 @@
+!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang Chủ - Trái Cây Nhiệt Đới Việt Nam</title>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+    <style>
+        * { box-sizing: border-box; scroll-behavior: smooth; }
+        body { font-family: 'Be Vietnam Pro', sans-serif; background-color: #f3faf5; color: #1d3527; line-height: 1.7; margin: 0; }
+        header { background: linear-gradient(135deg, #14532d, #15803d, #ca8a04); color: #fff; text-align: center; padding: 40px 20px; border-bottom: 5px solid #facc15; }
+        header h1 { font-family: 'Montserrat', sans-serif; margin: 0 0 10px 0; }
+
+        /* Thanh menu liên kết giữa các trang */
+        nav.page-nav { background-color: #0f3d21; padding: 14px; text-align: center; position: sticky; top: 0; z-index: 1000; }
+        nav.page-nav a { color: #fff; text-decoration: none; font-weight: 600; margin: 0 12px; padding: 8px 16px; border-radius: 20px; transition: 0.3s; display: inline-block; }
+        nav.page-nav a:hover { background-color: #16a34a; color: #fef08a; }
+        nav.page-nav a.active { background-color: #facc15; color: #14532d; font-weight: 700; }
+
+        .container { max-width: 980px; margin: 30px auto; background: #fff; padding: 35px; border-radius: 14px; box-shadow: 0 8px 24px rgba(0,0,0,0.08); }
+        h2 { font-family: 'Montserrat', sans-serif; color: #14532d; border-bottom: 3px solid #dcfce7; padding-bottom: 8px; }
+        .toc { background: #f0fdf4; border-left: 5px solid #16a34a; padding: 15px 25px; border-radius: 8px; margin-bottom: 30px; }
+        .toc a { color: #15803d; font-weight: 600; text-decoration: none; }
+        .toc a:hover { text-decoration: underline; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        thead { background: #15803d; color: #fff; }
+        th, td { padding: 12px 15px; border-bottom: 1px solid #dcfce7; text-align: left; }
+        tbody tr:nth-child(even) { background-color: #f4fbf6; }
+        figure { text-align: center; background: #f9fdfb; padding: 15px; border-radius: 10px; border: 1px solid #dcfce7; }
+        figure img { max-width: 100%; border-radius: 8px; }
+        .next-page-box { text-align: right; margin-top: 30px; padding-top: 20px; border-top: 1px dashed #bbf7d0; }
+        .btn-link { background-color: #15803d; color: #fff; padding: 10px 20px; text-decoration: none; border-radius: 8px; font-weight: 600; }
+        .btn-link:hover { background-color: #14532d; }
+        footer { background: #0f3d21; color: #dcfce7; text-align: center; padding: 20px; margin-top: 40px; }
+    </style>
+</head>
+<body>
+    <header>
+<h1>🥭 TRÁI CÂY NHIỆT ĐỚI VIỆT NAM 🍍</h1>
+        <p>Hệ thống website đa trang giới thiệu đặc sản trái cây ba miền</p>
+    </header>
+
+    <!-- LIÊN KẾT GIỮA CÁC TRANG -->
+    <nav class="page-nav">
+        <a href="index.html" class="active">🏠 Trang Chủ</a>
+        <a href="mien-bac.html">🌸 Trái Cây Miền Bắc &amp; Trung</a>
+        <a href="mien-nam.html">🌴 Trái Cây Miền Nam</a>
+    </nav>
+
+    <div class="container">
+        <!-- Liên kết nội bộ trong trang -->
+        <div class="toc">
+            <h3>📑 Mục lục trang chủ:</h3>
+            <ul>
+                <li><a href="#gioi-thieu">1. Giới thiệu chung về trái cây Việt Nam</a></li>
+                <li><a href="#bang-tong-hop">2. Bảng tổng hợp các loại quả tiêu biểu</a></li>
+            </ul>
+        </div>
+
+        <section id="gioi-thieu">
+            <h2>1. Giới Thiệu Chung Về Trái Cây Việt Nam</h2>
+            <p>Việt Nam có khí hậu <b>nhiệt đới ẩm gió mùa</b> trải dài qua nhiều vĩ độ, tạo nên sự đa dạng tuyệt vời về các loại quả đặc sản. Bạn có thể khám phá chi tiết từng vùng qua thanh menu phía trên:</p>
+            <ul>
+                <li>Xem đặc sản vùng núi và đồng bằng phía Bắc tại trang <a href="mien-bac.html"><b>Trái Cây Miền Bắc &amp; Trung</b></a>.</li>
+                <li>Xem thiên đường trái cây miệt vườn sông nước tại trang <a href="mien-nam.html"><b>Trái Cây Miền Nam</b></a>.</li>
+            </ul>
+            <figure>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Hapus_Mango.jpg/800px-Hapus_Mango.jpg"
+                     alt="Xoài nhiệt đới"
+                     onerror="this.src='https://placehold.co/750x380/15803d/fef08a?text=Trai+Cay+Nhiet+Doi+Viet+Nam'">
+                <figcaption>Hình 1: Trái cây nhiệt đới Việt Nam phong phú và giàu dinh dưỡng.</figcaption>
+            </figure>
+        </section>
+
+        <section id="bang-tong-hop">
+            <h2>2. Bảng Tổng Hợp Các Loại Quả Tiêu Biểu</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tên Trái Cây</th>
+                        <th>Vùng Nổi Tiếng</th>
+                        <th>Mùa Vụ</th>
+                        <th>Xem Chi Tiết</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><b>Vải thiều &amp; Nhãn lồng</b></td>
+                        <td>Bắc Giang, Hưng Yên</td>
+                        <td>Tháng 5 – Tháng 8</td>
+                        <td><a href="mien-bac.html">Xem trang Miền Bắc →</a></td>
+                    </tr>
+                    <tr>
+                        <td><b>Thanh long</b></td>
+                        <td>Bình Thuận, Long An</td>
+<li><b>Vải thiều Lục Ngạn (Bắc Giang):</b> Quả to, vỏ đỏ mỏng, cùi dày ngọt đậm và hạt nhỏ.</li>
+                <li><b>Nhãn lồng Hưng Yên:</b> Cùi dày giòn, ráo nước, hương thơm dịu đặc trưng tiến vua.</li>
+                <li><b>Cam Cao Phong (Hòa Bình) &amp; Bưởi Diễn (Hà Nội):</b> Mọng nước, vị ngọt thanh, bảo quản được lâu.</li>
+            </ul>
+            <figure>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Litchi_chinensis_fruits.JPG/800px-Litchi_chinensis_fruits.JPG"
+                     alt="Quả vải thiều chín đỏ"
+                     onerror="this.src='https://placehold.co/750x380/0d9488/ffffff?text=Vai+Thieu+Mien+Bac'">
+                <figcaption>Hình 1: Vải thiều chín đỏ rực rỡ mỗi độ tháng 6 về.</figcaption>
+            </figure>
+        </section>
+
+        <section id="mien-trung">
+            <h2>2. Đặc Sản Trái Cây Miền Trung</h2>
+            <ul>
+                <li><b>Thanh long Bình Thuận:</b> Được trồng trên vùng đất nắng gió, vị ngọt thanh mát, xuất khẩu đi nhiều nước.</li>
+                <li><b>Bưởi Phúc Trạch (Hà Tĩnh):</b> Tép bưởi hồng đào, giòn ngọt và thanh khiết.</li>
+                <li><b>Xoài Cam Lâm (Khánh Hòa):</b> Vùng đất nổi tiếng với giống xoài canh nông và xoài Úc thơm ngọt.</li>
+            </ul>
+            <figure>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Pitaya_cross_section_ed2.jpg/800px-Pitaya_cross_section_ed2.jpg"
+                     alt="Thanh long ruột trắng"
+                     onerror="this.src='https://placehold.co/750x380/15803d/fef08a?text=Thanh+Long+Mien+Trung'">
+                <figcaption>Hình 2: Thanh long — đặc sản giải nhiệt nổi tiếng của miền Trung.</figcaption>
+            </figure>
+        </section>
+
+        <div class="nav-bottom">
+            <a href="index.html" class="btn-link">← Quay lại Trang Chủ</a>
+            <a href="mien-nam.html" class="btn-link">Trang tiếp theo: Trái Cây Miền Nam →</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>Website Trái Cây Nhiệt Đới Việt Nam — Trang Miền Bắc &amp; Trung (mien-bac.html)</p>
+    </footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trái Cây Miền Bắc & Trung - Đặc Sản Việt Nam</title>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+    <style>
+        * { box-sizing: border-box; scroll-behavior: smooth; }
+        body { font-family: 'Be Vietnam Pro', sans-serif; background-color: #f3faf5; color: #1d3527; line-height: 1.7; margin: 0; }
+        header { background: linear-gradient(135deg, #166534, #0d9488); color: #fff; text-align: center; padding: 40px 20px; border-bottom: 5px solid #facc15; }
+        header h1 { font-family: 'Montserrat', sans-serif; margin: 0 0 10px 0; }
+
+        nav.page-nav { background-color: #0f3d21; padding: 14px; text-align: center; position: sticky; top: 0; z-index: 1000; }
+        nav.page-nav a { color: #fff; text-decoration: none; font-weight: 600; margin: 0 12px; padding: 8px 16px; border-radius: 20px; transition: 0.3s; display: inline-block; }
+        nav.page-nav a:hover { background-color: #16a34a; color: #fef08a; }
+        nav.page-nav a.active { background-color: #facc15; color: #14532d; font-weight: 700; }
+
+        .container { max-width: 980px; margin: 30px auto; background: #fff; padding: 35px; border-radius: 14px; box-shadow: 0 8px 24px rgba(0,0,0,0.08); }
+        h2 { font-family: 'Montserrat', sans-serif; color: #14532d; border-bottom: 3px solid #dcfce7; padding-bottom: 8px; }
+        figure { text-align: center; background: #f9fdfb; padding: 15px; border-radius: 10px; border: 1px solid #dcfce7; }
+        figure img { max-width: 100%; border-radius: 8px; }
+        .nav-bottom { display: flex; justify-content: space-between; margin-top: 30px; padding-top: 20px; border-top: 1px dashed #bbf7d0; }
+        .btn-link { background-color: #15803d; color: #fff; padding: 10px 20px; text-decoration: none; border-radius: 8px; font-weight: 600; }
+        .btn-link:hover { background-color: #14532d; }
+        footer { background: #0f3d21; color: #dcfce7; text-align: center; padding: 20px; margin-top: 40px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🌸 TRÁI CÂY ĐẶC SẢN MIỀN BẮC &amp; MIỀN TRUNG 🌸</h1>
+        <p>Hương vị mùa hè từ vùng trung du Bắc Bộ đến duyên hải nắng gió</p>
+    </header>
+
+    <!-- LIÊN KẾT GIỮA CÁC TRANG -->
+    <nav class="page-nav">
+        <a href="index.html">🏠 Trang Chủ</a>
+        <a href="mien-bac.html" class="active">🌸 Trái Cây Miền Bắc &amp; Trung</a>
+        <a href="mien-nam.html">🌴 Trái Cây Miền Nam</a>
+    </nav>
+
+    <div class="container">
+        <section id="mien-bac">
+            <h2>1. Đặc Sản Trái Cây Miền Bắc</h2>
+            <ul>
+<li><b>Vải thiều Lục Ngạn (Bắc Giang):</b> Quả to, vỏ đỏ mỏng, cùi dày ngọt đậm và hạt nhỏ.</li>
+                <li><b>Nhãn lồng Hưng Yên:</b> Cùi dày giòn, ráo nước, hương thơm dịu đặc trưng tiến vua.</li>
+                <li><b>Cam Cao Phong (Hòa Bình) &amp; Bưởi Diễn (Hà Nội):</b> Mọng nước, vị ngọt thanh, bảo quản được lâu.</li>
+            </ul>
+            <figure>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Litchi_chinensis_fruits.JPG/800px-Litchi_chinensis_fruits.JPG"
+                     alt="Quả vải thiều chín đỏ"
+                     onerror="this.src='https://placehold.co/750x380/0d9488/ffffff?text=Vai+Thieu+Mien+Bac'">
+                <figcaption>Hình 1: Vải thiều chín đỏ rực rỡ mỗi độ tháng 6 về.</figcaption>
+            </figure>
+        </section>
+
+        <section id="mien-trung">
+            <h2>2. Đặc Sản Trái Cây Miền Trung</h2>
+            <ul>
+                <li><b>Thanh long Bình Thuận:</b> Được trồng trên vùng đất nắng gió, vị ngọt thanh mát, xuất khẩu đi nhiều nước.</li>
+                <li><b>Bưởi Phúc Trạch (Hà Tĩnh):</b> Tép bưởi hồng đào, giòn ngọt và thanh khiết.</li>
+                <li><b>Xoài Cam Lâm (Khánh Hòa):</b> Vùng đất nổi tiếng với giống xoài canh nông và xoài Úc thơm ngọt.</li>
+            </ul>
+            <figure>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Pitaya_cross_section_ed2.jpg/800px-Pitaya_cross_section_ed2.jpg"
+                     alt="Thanh long ruột trắng"
+                     onerror="this.src='https://placehold.co/750x380/15803d/fef08a?text=Thanh+Long+Mien+Trung'">
+                <figcaption>Hình 2: Thanh long — đặc sản giải nhiệt nổi tiếng của miền Trung.</figcaption>
+            </figure>
+        </section>
+
+        <div class="nav-bottom">
+            <a href="index.html" class="btn-link">← Quay lại Trang Chủ</a>
+            <a href="mien-nam.html" class="btn-link">Trang tiếp theo: Trái Cây Miền Nam →</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>Website Trái Cây Nhiệt Đới Việt Nam — Trang Miền Bắc &amp; Trung (mien-bac.html)</p>
+    </footer>
+</body>
+</html>
+<li><b>Sầu riêng Ri6 &amp; Monthong (Tiền Giang, Bến Tre, Đắk Lắk):</b> Múi vàng ươm, hạt lép, vị béo ngậy và thơm nồng.</li>
+                <li><b>Măng cụt Lái Thiêu (Bình Dương) &amp; Cần Thơ:</b> Vỏ tím sẫm, ruột trắng ngần với vị chua ngọt cân bằng hoàn hảo.</li>
+                <li><b>Xoài cát Hòa Lộc (Tiền Giang):</b> Nổi tiếng với thịt quả vàng tươi, dẻo mịn và hương thơm quyến rũ.</li>
+                <li><b>Vú sữa Lò Rèn &amp; Chôm chôm nhãn:</b> Những thức quả ngọt lành không thể thiếu trong các miệt vườn sông nước.</li>
+            </ol>
+
+            <figure>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Mangosteen_fruit.jpg/800px-Mangosteen_fruit.jpg"
+                     alt="Măng cụt miền Nam"
+                     onerror="this.src='https://placehold.co/750x380/ca8a04/ffffff?text=Mang+Cut+Miet+Vuon+Mien+Nam'">
+                <figcaption>Hình 1: Măng cụt — "Nữ hoàng trái cây" của vùng miệt vườn Nam Bộ.</figcaption>
+            </figure>
+        </section>
+
+        <div class="nav-bottom">
+            <a href="mien-bac.html" class="btn-link">← Quay lại: Trái Cây Miền Bắc &amp; Trung</a>
+            <a href="index.html" class="btn-link">Về Trang Chủ 🏠</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>Website Trái Cây Nhiệt Đới Việt Nam — Trang Miền Nam (mien-nam.html)</p>
+    </footer>
+</body>
+</html>
